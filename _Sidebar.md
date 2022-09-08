@@ -12,7 +12,7 @@
 <summary> 📑 Meeting Log</summary>
 <ul>
 <li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/220826">220826 회의록</a></li>
-<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/220826">220827 회의록</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/220827">220827 회의록</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/220826">220829 회의록</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/220826">220901 회의록</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/220826">220903 회의록</a></li>
