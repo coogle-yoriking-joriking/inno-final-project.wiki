@@ -23,6 +23,6 @@
 <h1> ⚡트러블슈팅 </h1>
 <li><a href="https://naver.com">?</a></li>
 <h1> 📌그라운드 룰 </h1>
-<li><a href="https://naver.com">Team Rule</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/Team-Rule">Team Rule</a></li>
 <li><a href="https://naver.com">Github Rule</a></li>
 <li><a href="https://naver.com">Coding Convention</a></li>
