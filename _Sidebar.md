@@ -3,9 +3,9 @@
 <ul>
 <li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/Planning">Planning</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/ERD">ERD</a></li>
-<li><a href="https://naver.com">API</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/API">API</a></li>
 <li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/Wireframe">Wireframe</a></li>
-<li><a href="https://naver.com">Architecture</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki">Architecture</a></li>
 </ul>
 <h1> 📊 Agile Process </h1>
 <details>
