@@ -1,0 +1,28 @@
+<h1><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki">Home</h1>
+<h1> 📢 프로젝트 소개 </h1>
+<ul>
+<li><a href="https://naver.com">Planning</a></li>
+<li><a href="https://naver.com">ERD</a></li>
+<li><a href="https://naver.com">API</a></li>
+<li><a href="https://naver.com">Wireframe</a></li>
+<li><a href="https://naver.com">Architecture</a></li>
+</ul>
+<h1> 📊 Agile Process </h1>
+<details>
+<summary> 📑 Meeting Log</summary>
+<ul>
+<li><a href="https://naver.com">220826 회의</a></li>
+</ul>
+</details>
+<details>
+<summary>🗨️ Discussion</summary>
+<ul>
+<li><a href="https://naver.com">기획 변경</a></li>
+</ul>
+</details>
+<h1> ⚡트러블슈팅 </h1>
+<li><a href="https://naver.com">?</a></li>
+<h1> 📌그라운드 룰 </h1>
+<li><a href="https://naver.com">Team Rule</a></li>
+<li><a href="https://naver.com">Github Rule</a></li>
+<li><a href="https://naver.com">Coding Convention</a></li>
