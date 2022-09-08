@@ -20,7 +20,7 @@
 <details>
 <summary>🗨️ Discussion</summary>
 <ul>
-<li><a href="https://naver.com">기획 변경</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki">기획 변경</a></li>
 </ul>
 </details>
 <h1> ⚡트러블슈팅 </h1>
