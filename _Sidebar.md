@@ -21,7 +21,7 @@
 <details>
 <summary>🗨️ Discussion</summary>
 <ul>
-<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki">기획 변경</a></li>
+<li><a href="https://github.com/coogle-yoriking-joriking/inno-final-project/wiki/%EA%B8%B0%ED%9A%8D-%EB%B3%80%EA%B2%BD">기획 변경</a></li>
 </ul>
 </details>
 <h1> ⚡트러블슈팅 </h1>
